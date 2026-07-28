@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+advertools
+beautifulsoup4
+requests
+pandas
+scikit-learn
+networkX
+playwright
+fake-useragent
+textstat
